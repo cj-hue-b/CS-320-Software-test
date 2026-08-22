@@ -1,1 +1,5 @@
-# CS-320-Software-test
+I ensure functionality and security by applying structured testing practices and defensive programming techniques. Unit tests validate each method and class in isolation, confirming that expected behaviors occur under normal and edge case conditions. I also use input validation and constraints to prevent invalid data from entering the system. Writing tests early and running them helps catch defects before they become issues.
+
+I start by breaking down user requirements into testable behaviors. For example, constraints on contact fields (name length, phone number format, immutability of IDs) directly shape the structure of my classes and the assertions in my tests. I translate user needs into acceptance criteria, then into unit tests, ensuring the final implementation aligns with what the user expects. This keeps development focused and prevents misinterpretation of requirements.
+
+I approach software design by focusing on modularity and testability. I begin with small classes that are easy to understand and verify. I design methods that perform one job well, making them easier to test and maintain.
